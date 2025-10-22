@@ -1,0 +1,5 @@
+{
+  "name": "Zanvexis Gerador de Holerite Digital",
+  "description": "Uma aplicação web simples e intuitiva para gerar holerites/recibos de pagamento profissionais em PDF de forma local no navegador, sem a necessidade de armazenamento de dados em servidores externos.",
+  "requestFramePermissions": []
+}
